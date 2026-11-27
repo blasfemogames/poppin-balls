@@ -2,7 +2,7 @@
 
 Last updated: 26 November 2026
 
-Poppin' Balls ("the app") is a casual puzzle game developed by [DEVELOPER NAME].
+Poppin' Balls ("the app") is a casual puzzle game developed by Blasfemo Games.
 
 ## Data collection
 The app does not collect, transmit, share or sell any personal data. It does not require an account and does not connect to the internet.
@@ -20,4 +20,4 @@ The app does not knowingly collect personal information from anyone, including c
 If this policy changes, the updated version will be published at this address with a new date.
 
 ## Contact
-If you have questions, contact: [YOUR EMAIL]
+If you have questions, contact: blasfemo.games@gmail.com
